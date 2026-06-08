@@ -164,3 +164,195 @@ body {
         font-size: 1rem;
     }
 }
+
+/* Página de Mapa y Pistas */
+
+.hero-pistas {
+    min-height: 70vh;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.60),
+        rgba(0, 0, 0, 0.70)
+    ), url("../img/fondo-pistas.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+.hero-pistas h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 8px black;
+}
+
+.hero-pistas p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.introduccion-pistas {
+    background-color: #ffffff;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.introduccion-pistas h2 {
+    font-size: 2.2rem;
+    color: #e60012;
+    margin-bottom: 25px;
+}
+
+.introduccion-pistas p {
+    max-width: 900px;
+    margin: 15px auto;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Copas */
+
+.seccion-copas {
+    background-color: #101820;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.seccion-copas h2 {
+    font-size: 2.3rem;
+    margin-bottom: 35px;
+}
+
+.contenedor-copas {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.tarjeta-copa {
+    background-color: #ffffff;
+    color: #222;
+    border-radius: 18px;
+    padding: 25px 20px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-copa:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(255, 215, 0, 0.35);
+}
+
+.tarjeta-copa img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.tarjeta-copa h3 {
+    color: #e60012;
+    margin-bottom: 12px;
+}
+
+.tarjeta-copa p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Tabla de pistas */
+
+.tabla-pistas {
+    background-color: #f4f4f4;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.tabla-pistas h2 {
+    color: #e60012;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.tabla-pistas p {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.tabla-pistas table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabla-pistas th,
+.tabla-pistas td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-pistas th {
+    background-color: #e60012;
+    color: white;
+}
+
+.tabla-pistas tr:hover {
+    background-color: #fff3c4;
+}
+
+/* Responsive para Mapa y Pistas */
+
+@media (max-width: 992px) {
+    .contenedor-copas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-pistas h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor-copas {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-pistas h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-pistas p {
+        font-size: 1rem;
+    }
+
+    .tabla-pistas table {
+        font-size: 0.85rem;
+    }
+
+    .tabla-pistas th,
+    .tabla-pistas td {
+        padding: 10px;
+    }
+
+    .tabla-pistas {
+    overflow-x: auto;
+    }
+
+    .tabla-pistas table {
+    min-width: 750px;
+    }
+}
