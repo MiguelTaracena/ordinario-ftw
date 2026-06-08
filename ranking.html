@@ -176,12 +176,126 @@
 
             </div>
         </section>
+        <section class="formulario-ranking" aria-labelledby="titulo-formulario-ranking">
+    <h2 id="titulo-formulario-ranking">Regístrate para iniciar tu camino competitivo</h2>
+
+    <p>
+        Completa este formulario para simular un registro dentro de la comunidad competitiva.
+        Los datos permiten conocer tu estilo de juego y el tipo de ranking que más te interesa.
+    </p>
+
+    <form id="formRanking">
+        <div class="grupo-formulario">
+            <label for="nombreJugador">Nombre de jugador:</label>
+            <input 
+                type="text" 
+                id="nombreJugador" 
+                name="nombreJugador" 
+                placeholder="Ejemplo: SpeedMario"
+                required>
+        </div>
+
+        <div class="grupo-formulario">
+            <label for="correoJugador">Correo electrónico:</label>
+            <input 
+                type="email" 
+                id="correoJugador" 
+                name="correoJugador" 
+                placeholder="ejemplo@correo.com"
+                required>
+        </div>
+
+        <div class="grupo-formulario">
+            <label for="passwordJugador">Contraseña:</label>
+            <input 
+                type="password" 
+                id="passwordJugador" 
+                name="passwordJugador" 
+                placeholder="Crea una contraseña"
+                required>
+        </div>
+
+        <div class="grupo-formulario">
+            <label for="rankingInteres">Ranking de interés:</label>
+            <select id="rankingInteres" name="rankingInteres" required>
+                <option value="">Selecciona una opción</option>
+                <option value="contrarreloj">Contrarreloj</option>
+                <option value="lounge">Lounge</option>
+                <option value="ambos">Ambos</option>
+            </select>
+        </div>
+
+        <fieldset class="grupo-formulario">
+            <legend>Estilo de jugador:</legend>
+
+            <label>
+                <input type="radio" name="estiloJugador" value="velocidad" required>
+                Velocidad
+            </label>
+
+            <label>
+                <input type="radio" name="estiloJugador" value="estrategia">
+                Estrategia
+            </label>
+
+            <label>
+                <input type="radio" name="estiloJugador" value="defensivo">
+                Defensivo
+            </label>
+        </fieldset>
+
+        <div class="grupo-formulario">
+            <label for="nivelExperiencia">
+                Nivel de experiencia:
+                <span id="valorExperiencia">5</span>/10
+            </label>
+
+            <input 
+                type="range" 
+                id="nivelExperiencia" 
+                name="nivelExperiencia" 
+                min="1" 
+                max="10" 
+                value="5">
+        </div>
+
+        <div class="grupo-formulario checkbox-formulario">
+            <label>
+                <input type="checkbox" id="aceptoReglas" name="aceptoReglas" required>
+                Acepto respetar las reglas de la comunidad competitiva.
+            </label>
+        </div>
+
+        <button type="submit" class="boton-formulario">Enviar registro</button>
+
+        <p id="mensajeFormulario" class="mensaje-formulario" aria-live="polite"></p>
+    </form>
+</section>
     </main>
 
     <footer class="pie-pagina">
-        <p>Proyecto final - Fundamentos de Tecnologías Web</p>
-        <p>Sitio fan realizado con fines educativos.</p>
-    </footer>
+    <div class="contenido-footer">
+        <section>
+            <h2>Mario Kart World Fan Site</h2>
+            <p>Proyecto final - Fundamentos de Tecnologías Web</p>
+            <p>Sitio fan realizado con fines educativos.</p>
+        </section>
+
+        <section aria-labelledby="titulo-enlaces-footer">
+            <h2 id="titulo-enlaces-footer">Enlaces del sitio</h2>
+
+            <ul class="enlaces-footer">
+                <li><a href="index.html">Volver al inicio</a></li>
+                <li><a href="pistas.html">Consultar mapa y pistas</a></li>
+                <li><a href="personajes.html">Ver personajes</a></li>
+                <li><a href="vehiculos.html">Explorar vehículos</a></li>
+                <li><a href="items.html">Consultar items</a></li>
+                <li><a href="competitivo.html">Conocer competitivo</a></li>
+                <li><a href="ranking.html">Ver rankings</a></li>
+            </ul>
+        </section>
+    </div>
+</footer>
 
     <script src="js/main.js"></script>
 </body>
