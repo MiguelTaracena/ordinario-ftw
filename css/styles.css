@@ -1210,3 +1210,240 @@ body {
         font-size: 2rem;
     }
 }
+
+/* Página Ranking */
+
+.hero-ranking {
+    min-height: 75vh;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.75)
+    ), url("../img/fondo-ranking.webp");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+.hero-ranking h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 8px black;
+}
+
+.hero-ranking p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 0 auto 30px;
+}
+
+.introduccion-ranking {
+    background-color: #ffffff;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.introduccion-ranking h2 {
+    font-size: 2.2rem;
+    color: #e60012;
+    margin-bottom: 25px;
+}
+
+.introduccion-ranking p {
+    max-width: 950px;
+    margin: 15px auto;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Tipos de ranking */
+
+.tipos-ranking {
+    background-color: #101820;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.tipos-ranking h2 {
+    font-size: 2.3rem;
+    margin-bottom: 35px;
+}
+
+.contenedor-ranking {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.tarjeta-ranking {
+    background-color: #ffffff;
+    color: #222;
+    border-radius: 22px;
+    padding: 32px 26px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-ranking:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 26px rgba(255, 215, 0, 0.35);
+}
+
+.logo-ranking {
+    background-color: #f4f4f4;
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.logo-ranking img {
+    width: 170px;
+    height: 120px;
+    object-fit: contain;
+}
+
+.tarjeta-ranking h3 {
+    color: #e60012;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+.tarjeta-ranking p {
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+/* Comparación */
+
+.comparacion-ranking {
+    background-color: #f4f4f4;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.comparacion-ranking h2 {
+    color: #e60012;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+.comparacion-ranking table {
+    width: 100%;
+    min-width: 850px;
+    max-width: 1050px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.comparacion-ranking th,
+.comparacion-ranking td {
+    padding: 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.comparacion-ranking th {
+    background-color: #e60012;
+    color: white;
+}
+
+.comparacion-ranking tr:hover {
+    background-color: #fff3c4;
+}
+
+/* Consejos */
+
+.consejos-ranking {
+    background-color: #ffffff;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.consejos-ranking h2 {
+    color: #e60012;
+    font-size: 2.2rem;
+    margin-bottom: 35px;
+}
+
+.contenedor-consejos-ranking {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.consejo-ranking {
+    background-color: #f4f4f4;
+    border-radius: 18px;
+    padding: 28px 20px;
+    text-align: left;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+.consejo-ranking span {
+    display: inline-block;
+    background-color: #ffd700;
+    color: #111;
+    font-weight: bold;
+    padding: 8px 14px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.consejo-ranking h3 {
+    color: #e60012;
+    margin-bottom: 12px;
+}
+
+.consejo-ranking p {
+    line-height: 1.6;
+}
+
+/* Responsive Ranking */
+
+@media (max-width: 950px) {
+    .contenedor-ranking {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-consejos-ranking {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-ranking h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-ranking h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-ranking p {
+        font-size: 1rem;
+    }
+
+    .contenedor-consejos-ranking {
+        grid-template-columns: 1fr;
+    }
+
+    .logo-ranking img {
+        width: 140px;
+        height: 100px;
+    }
+}
