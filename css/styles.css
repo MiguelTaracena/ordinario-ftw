@@ -356,3 +356,255 @@ body {
     min-width: 750px;
     }
 }
+
+/* Página de Personajes */
+
+.hero-personajes {
+    min-height: 70vh;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.60),
+        rgba(0, 0, 0, 0.70)
+    ), url("../img/fondo-personajes.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+}
+
+.hero-personajes h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 8px black;
+}
+
+.hero-personajes p {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.introduccion-personajes {
+    background-color: #ffffff;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.introduccion-personajes h2 {
+    font-size: 2.2rem;
+    color: #e60012;
+    margin-bottom: 25px;
+}
+
+.introduccion-personajes p {
+    max-width: 900px;
+    margin: 15px auto;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Tarjetas de personajes */
+
+.personajes-destacados {
+    background-color: #101820;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.personajes-destacados h2 {
+    font-size: 2.3rem;
+    margin-bottom: 35px;
+}
+
+.contenedor-personajes {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.tarjeta-personaje {
+    background-color: #ffffff;
+    color: #222;
+    border-radius: 18px;
+    padding: 25px 20px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta-personaje:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(255, 215, 0, 0.35);
+}
+
+.tarjeta-personaje img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.tarjeta-personaje h3 {
+    color: #e60012;
+    margin-bottom: 12px;
+}
+
+.tarjeta-personaje p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Tabla de personajes */
+
+.tabla-personajes {
+    background-color: #f4f4f4;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+    overflow-x: auto;
+}
+
+.tabla-personajes h2 {
+    color: #e60012;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.tabla-personajes p {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.tabla-personajes table {
+    width: 100%;
+    min-width: 750px;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabla-personajes th,
+.tabla-personajes td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-personajes th {
+    background-color: #e60012;
+    color: white;
+}
+
+.tabla-personajes tr:hover {
+    background-color: #fff3c4;
+}
+
+/* Responsive personajes */
+
+@media (max-width: 992px) {
+    .contenedor-personajes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-personajes h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor-personajes {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-personajes h1 {
+        font-size: 2.4rem;
+    }
+
+    .hero-personajes p {
+        font-size: 1rem;
+    }
+}
+
+/* Clasificación de personajes */
+
+.clasificacion-personajes {
+    background-color: #ffffff;
+    color: #222;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.clasificacion-personajes h2 {
+    color: #e60012;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.clasificacion-personajes p {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+}
+
+.tabla-traduccion {
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+.tabla-traduccion table {
+    width: 100%;
+    min-width: 500px;
+    max-width: 700px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #f4f4f4;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabla-traduccion th,
+.tabla-traduccion td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-traduccion th {
+    background-color: #e60012;
+    color: white;
+}
+
+.imagen-clasificacion {
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+.imagen-clasificacion img {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+}
+
+.imagen-clasificacion figcaption {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Ajuste para tablas largas */
+
+.tabla-personajes {
+    overflow-x: auto;
+}
+
+.tabla-personajes table {
+    min-width: 850px;
+}
